@@ -7,5 +7,5 @@ Website of the football squad Ligamentos Cruzeiro (Serie 4, Liga Pro): statistic
 ## Team
 - Repo: GermanAbuArab/ligamentos
 - Implementers: 1
-- Verify: npm run lint && npx tsc --noEmit
+- Verify: npm test && npm run lint && npx tsc --noEmit
 - Needs the owner: production deploys, credentials, spending
